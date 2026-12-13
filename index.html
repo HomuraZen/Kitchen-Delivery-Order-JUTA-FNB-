@@ -151,6 +151,12 @@ function logToSheet(orderId, orderDate, submittedAt, staffName, branch, items) {
 // Categorized kitchen SKU catalog
 const categories = [
   {
+    name: "Bar",
+    items: [
+      { name: "Coffee Bean 1kg", unit: "Pkt" },
+    ]
+  },
+  {
     name: "Protein / Ready Item",
     items: [
       { name: "Angus Beef", unit: "Pkt" },
@@ -181,12 +187,15 @@ const categories = [
     name: "Sauce & Curry",
     items: [
       { name: "Asam Pedas", unit: "Pkt" },
+      { name: "Blackpepper Sauce 40g", unit: "Pkt" },
       { name: "Dashi Powder", unit: "Pkt" },
       { name: "Dry Curry", unit: "Pkt" },
+      { name: "Fish Batter Mix", unit: "Pkt" },
       { name: "Fried Powder", unit: "Pkt" },
       { name: "Japanese Curry", unit: "Pkt" },
       { name: "Mala Base", unit: "Pkt" },
       { name: "Mapo Tofu Sauce", unit: "Pkt" },
+      { name: "Mushroom Sauce 40g", unit: "Pkt" },
       { name: "Mutton Curry", unit: "Pkt" },
       { name: "Tobiko", unit: "Box" },
       { name: "Tomato Bolognese", unit: "Pkt" },
@@ -201,6 +210,7 @@ const categories = [
       { name: "Durian Paste", unit: "Pkt" },
       { name: "Fried Garlic", unit: "Pkt" },
       { name: "Fried Onion", unit: "Pkt" },
+      { name: "Heinz Tomato Sauce", unit: "Pkt" },
       { name: "Japanese Rice", unit: "Ctn" },
       { name: "Scallion Oil", unit: "Pkt" },
       { name: "Teriyaki Sauce", unit: "Pkt" },
@@ -210,7 +220,6 @@ const categories = [
   {
     name: "Off Season",
     items: [
-      { name: "Black Pepper", unit: "Pkt" },
       { name: "Potato Wedges", unit: "Pkt" },
       { name: "Spring Chicken", unit: "Pkt" },
     ]
